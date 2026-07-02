@@ -1,0 +1,12 @@
+.agents/
+.codex/
+.venv/
+__pycache__/
+*.pyc
+
+result/
+tmp/
+temp/
+
+.DS_Store
+Thumbs.db
